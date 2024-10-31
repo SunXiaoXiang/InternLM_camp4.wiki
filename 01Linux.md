@@ -799,9 +799,5 @@ vscode中remote-ssh连接后编辑代码hello_world.py。
 ![[Pasted image 20241030135204.png]]
 
 
-$$
-\text{财务指标考核得分} = \left( \frac{\text{累计完成纯合同}}{\text{累计纯合同额指标}} \times 100 \times 10\% + \frac{\text{累计完成纯收入}}{\text{累计纯收入额指标}} \times 100 \times 15\% \right) + \left( \frac{\text{当季完成纯合同}}{\text{当季纯合同额指标}} \times 100 \times 10\% + \frac{\text{当季完成纯收入}}{\text{当季纯收入额指标}} \times 100 \times 15\% \right)
-$$
-
 
 
