@@ -44,7 +44,7 @@ stat filename
 当touch指定时间更新时：
 ![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L0/linux/05.png)
 当使用touch -d指定修改时，将完整更新三个时间。
-![[Pasted image 20240712233348.png]]
+![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L0/linux/06.png)
 
 添加的Bash脚本，如下：
 ```bash
@@ -105,11 +105,11 @@ chmod +x show_times.sh
 - `-v`：显示详细的创建过程。
 
 创建一个新文件夹，使用tree查看目录树形（pip install tree，安装后可使用）。
-![[Pasted image 20240712233929.png]]
+![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L0/linux/07.png)
 创建多层文件夹，使用tree查看目录树形
-![[Pasted image 20240712234048.png]]
+![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L0/linux/08.png)
 创建文件夹并设置权限，使用tree查看目录树形
-![[Pasted image 20240712234247.png]]
+![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L0/linux/09.png)
 ### 注意事项
 - `mkdir` 命令默认情况下不会递归创建目录，如果父目录不存在，则会报错。使用 `-p` 选项可以避免这个问题。
 - 创建目录时，默认的权限模式是 `rwxr-xr-x`（即 755），可以通过 `-m` 选项自定义权限。
@@ -126,7 +126,7 @@ cd ..  # 更换到上一级目录
 cd /   # 更换到root 目录
 ```
 执行截图。
-![[Pasted image 20240713003414.png]]
+![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L0/linux/10.png)
 #### 1.1.4 pwd
 #### 命令：`pwd`
 "print working directory"，即打印当前工作目录。
@@ -137,7 +137,7 @@ cd /   # 更换到root 目录
 
 假设当前目录是 `/root/share`，并且 `/root/share` 是一个符号链接，指向 `/share`。
 
-![[Pasted image 20240713003928.png]]
+![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L0/linux/11.png)
 
 #### 1.1.5 cat
 #### 命令：`cat`
