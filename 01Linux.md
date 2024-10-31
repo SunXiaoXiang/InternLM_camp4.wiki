@@ -299,11 +299,11 @@ cp -rvp /path/to/source_dir/ /path/to/destination_dir/
 
 通过这些示范，你可以灵活地使用 `cp` 命令来复制文件和目录，并根据需要选择合适的选项。
 
-![[Pasted image 20240716002338.png]]
+![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L0/linux/12.png)
 
-![[Pasted image 20240716002547.png]]
+![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L0/linux/13.png)
 
-![[Pasted image 20240716002942.png]]
+![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L0/linux/14.png)
 
 "link"，即链接。这个命令用于创建链接文件，包括硬链接和符号链接（软链接）。链接文件类似于 Windows 中的快捷方式，可以指向另一个文件或目录。`ln` 命令有两种类型的链接：硬链接（hard link）和符号链接（symbolic link 或 soft link）。
 
@@ -437,7 +437,7 @@ mv -v /path/to/source_dir /path/to/destination_dir
 
 通过这些示范，你可以灵活地使用 `mv` 命令来移动文件和目录，并根据需要选择合适的选项。
 
-![[Pasted image 20240716004539.png]]
+![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L0/linux/15.png)
 
 `rm` 命令是 Linux 和 Unix 系统中的一个基本命令，用于删除文件和目录。以下是 `rm` 命令的常用示范和参数解释：
 
@@ -497,7 +497,7 @@ rm -rv /path/to/source_dir
 ```
 
 通过这些示范，你可以灵活地使用 `rm` 命令来删除文件和目录，并根据需要选择合适的选项。请注意，`rm` 命令删除的文件和目录通常无法恢复，因此在使用时要格外小心。
-![[Pasted image 20240716005032.png]]
+![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L0/linux/16.png)
 
 #### 1.1.9 find
 
@@ -568,7 +568,7 @@ find /home/user -name "*.log" -mtime -30 -exec rm {} \;
 
 通过这些示范，你可以灵活地使用 `find` 命令来查找文件和目录，并根据需要执行相应的操作。`find` 命令非常强大，可以满足各种复杂的搜索需求。
 
-![[Pasted image 20240716010146.png]]
+![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L0/linux/17.png)
 
 #### 1.1.10 ls
 
@@ -639,8 +639,8 @@ ls -lha
 
 通过这些示范，你可以灵活地使用 `ls` 命令来列出目录内容，并根据需要选择合适的选项。`ls` 命令是日常使用中非常实用的工具，可以帮助你快速查看和管理文件和目录。
 
-![[Pasted image 20240716010503.png]]
-![[Pasted image 20240716010555.png]]
+![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L0/linux/18.png)
+![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L0/linux/19.png)
 
 
 #### 1.1.11 sed
@@ -715,7 +715,7 @@ sed -i 's/apple/orange/g' file.txt
 
 通过这些示范，你可以灵活地使用 `sed` 命令来处理文本，并根据需要选择合适的选项和命令。`sed` 命令是文本处理中非常实用的工具，可以帮助你快速完成各种复杂的文本操作。
 
-![[Pasted image 20240716012114.png]]
+![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L0/linux/20.png)
 
 
 ### 1.2 进程管理
@@ -778,25 +778,25 @@ sudo apt-get install psmisc
 ## 关卡任务
 ### linux闯关任务
 vscode中remote-ssh连接后编辑代码hello_world.py。
-![[Pasted image 20240716172644.png]]
+![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L0/linux/21.png)
 在vscode，terminal中执行代码。
-![[Pasted image 20240716175008.png]]
+![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L0/linux/22.png)
 在ports中映射端口。
-![[Pasted image 20240716175033.png]]
+![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L0/linux/23.png)
 在本地电脑上就可以显示服务器的页面了。
-![[Pasted image 20241029175430.png]]
+![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L0/linux/24.png)
 
 ### 可选任务1（linux基础命令）
 如笔记上部分。
 
 ### 可选任务2（vscode远程开发并创建一个conda环境）
 该conda环境名为demo。
-![[Pasted image 20240716175420.png]]
+![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L0/linux/25.png)
 创建完成，并激活环境demo。
-![[Pasted image 20240716180024.png]]
+![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L0/linux/26.png)
 ### 可选任务3（创建并执行test.sh脚本）
 在demo环境中，创建并激活test.sh脚本
-![[Pasted image 20241030135204.png]]
+![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L0/linux/27.png)
 
 
 
