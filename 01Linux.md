@@ -34,6 +34,7 @@ ls -lu
 stat filename
 
 当touch一个不存在的文件，不同命令查看文件的三个时间情况（注：show_time.sh 脚本将显示访问时间和修改时间）
+![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L0/linux/01.png)
 ![[Pasted image 20240712231849.png]]
 当touch -a更新access time时：
 ![[Pasted image 20240712232221.png]]
