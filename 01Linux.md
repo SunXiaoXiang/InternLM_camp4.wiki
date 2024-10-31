@@ -35,15 +35,14 @@ stat filename
 
 当touch一个不存在的文件，不同命令查看文件的三个时间情况（注：show_time.sh 脚本将显示访问时间和修改时间）
 ![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L0/linux/01.png)
-![[Pasted image 20240712231849.png]]
 当touch -a更新access time时：
-![[Pasted image 20240712232221.png]]
+![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L0/linux/02.png)
 当touch -m更新modify time时：
-![[Pasted image 20240712232422.png]]
+![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L0/linux/03.png)
 
-![[Pasted image 20240712232924.png]]
+![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L0/linux/04.png)
 当touch指定时间更新时：
-![[Pasted image 20240712233125.png]]
+![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L0/linux/05.png)
 当使用touch -d指定修改时，将完整更新三个时间。
 ![[Pasted image 20240712233348.png]]
 
