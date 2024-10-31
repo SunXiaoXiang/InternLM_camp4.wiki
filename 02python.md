@@ -44,10 +44,9 @@ class Solution:
 - 如果追求更高的效率和性能，推荐使用字典的方案。如果代码简洁性和可读性更为重要，且处理的字符串规模较小，可以选择直接操作字符串的方案。
 
 结果截图
-![[Pasted image 20241031105454.png]]
+![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L0/python/01.png)
 
-![[Pasted image 20241031105519.png]]
-
+![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L0/python/02.png)
 
 
 # Python 任务2  下面是一段调用书生浦语API实现将非结构化文本转化成结构化json的例子，其中有一个小bug会导致报错。请大家自行通过debug功能定位到报错原因并做修正。
@@ -89,15 +88,15 @@ print(res_json)
 
 
 使用vscode远程创建这个py文件
-![[Pasted image 20241031152348.png]]
+![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L0/python/03.png)
 
 debug过程：
 1. 未安装openai，使用pip install openai
-![[Pasted image 20241031152821.png]]
+![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L0/python/04.png)
 2. json loads报错，已经是json格式了，这里需要json dumps，而不是loads
-![[Pasted image 20241031154652.png]]
+![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L0/python/05.png)
 3. 修改后，debug完成，直接python parse2json.py，输出正确json格式。
-![[Pasted image 20241031161011.png]]
+![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L0/python/06.png)
 
 # Python 任务3 使用VScode连接开发机后使用`pip install -t`命令安装一个numpy到看开发机`/root/myenvs`目录下，并成功在一个新建的python文件中引用。
 
@@ -112,7 +111,7 @@ pip install <somepackage> --target /root/myenvs
 pip install -t /root/myenvs numpy
 ```
 
-![[Pasted image 20241031150459.png]]
+![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L0/python/07.png)
 2. 编写测试test_numpy.py
 test_numpy.py文件
 ```python
@@ -130,4 +129,4 @@ arr = np.array([1, 2, 3, 4, 5])
 print(arr)
 ```
 3. 在上述环境中，引用已安装好的numpy，并测试test_numpy.py通过
-![[Pasted image 20241031151221.png]]
+![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L0/python/08.png)
