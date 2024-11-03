@@ -3,23 +3,23 @@
 
 在HF上下载模型internlm2_5-1_8b
 
-![[Pasted image 20241103233833.png]]
+![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L0/maas/01.png)
 
 下载internlm2_5-1_8B模型并运行
-![[Pasted image 20241103234726.png]]
+![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L0/maas/02.png)
 
 
 
 # 作业2 模型上传
-![[Pasted image 20241103234942.png]]
+![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L0/maas/03.png)
 
-![[Pasted image 20241103235306.png]]
+![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L0/maas/04.png)
 
 # 作业3 space上传
-![[Pasted image 20241103235432.png]]
+![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L0/maas/05.png)
 
-![[Pasted image 20241103235512.png]]
+![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L0/maas/06.png)
 
-![[Pasted image 20241104000050.png]]
+![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L0/maas/07.png)
 
-![[Pasted image 20241104000121.png]]
+![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L0/maas/08.png)
