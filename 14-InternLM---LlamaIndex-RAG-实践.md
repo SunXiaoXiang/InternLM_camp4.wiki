@@ -333,13 +333,12 @@ streamlit run app.py
 **任务要求1（必做，参考readme_api.md）**：基于 LlamaIndex 构建自己的 RAG 知识库，寻找一个问题 A 在使用 LlamaIndex 之前 浦语 API 不会回答，借助 LlamaIndex 后 浦语 API 具备回答 A 的能力，截图保存
 
 步骤截图 1
-![[Pasted image 20241229025206.png]]
+![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L1/G400/01.png)
 步骤截图 2
-![[Pasted image 20241229025327.png]]
-
+![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L1/G400/02.png)
 步骤截图 3 回答 xtuner 并不正确
-![[Pasted image 20241229032352.png]]
+![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L1/G400/03.png)
 步骤截图 4 RAG 回答 XTuner 正确
-![[Pasted image 20241229034058.png]]
+![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L1/G400/04.png)
 streamlit + RAG 回答截图
-![[Pasted image 20241229040251.png]]
+![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L1/G400/05.png)
