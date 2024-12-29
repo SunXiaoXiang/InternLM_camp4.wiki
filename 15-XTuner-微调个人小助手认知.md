@@ -384,4 +384,4 @@ streamlit run /root/Tutorial/tools/L1_XTuner_code/xtuner_streamlit_demo.py
 
 运行后，确保端口映射正常，如果映射已断开则需要重新做一次端口映射。
 
-![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L1/G500/13.png)
+![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L1/G500/14.png)
