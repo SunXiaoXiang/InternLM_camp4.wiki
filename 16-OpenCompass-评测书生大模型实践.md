@@ -98,17 +98,13 @@ for d in cmmlu_datasets:
 pip install rouge
 python -c "import rouge; print(rouge.__version__)"
 ```
-![[Pasted image 20241230004303.png]]
+![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L1/G600/01.png)
 
 用 conda 安装成功
 ```
 conda install -c conda-forge rouge
 ```
-
-![[Pasted image 20241230004353.png]]
-
-
-![[Pasted image 20241230011917.png]]
-![[Pasted image 20241230011943.png]]
-
-![[Pasted image 20241230012011.png]]
+![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L1/G600/02.png)
+![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L1/G600/03.png)
+![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L1/G600/04.png)
+![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L1/G600/05.png)
