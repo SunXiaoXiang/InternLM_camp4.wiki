@@ -29,10 +29,11 @@ pip install torch==2.4.1 torchvision==0.19.1 torchaudio==2.4.1 --index-url https
 xtuner list-cfg
 ```
 输出内容为 XTuner 支持的微调模型，无报错。
-![[Pasted image 20241228082944.png]]
+![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L1/G500/01.png)
 
 
-![[Pasted image 20241228082813.png]]
+![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L1/G500/02.png)
+
 ## 数据准备
 
 1. 创建一个新的文件夹用于存储微调数据
@@ -41,12 +42,12 @@ mkdir -p /root/finetune/data && cd /root/finetune/data
 cp -r /root/Tutorial/data/assistant_Tuner.jsonl  /root/finetune/data
 ```
 
-![[Pasted image 20241228083838.png]]
+![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L1/G500/03.png)
 和教材比较少了一个目录 xtuner，添加这个目录
 ```bash
 mkdir -p /root/finetune/xtuner
 ```
-![[Pasted image 20241228084108.png]]
+![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L1/G500/04.png)
 执行后，输出目录结构和教材一致
 ```text
 finetune
@@ -123,7 +124,7 @@ if __name__ == "__main__":
 +   parser.add_argument("--new_text", default="西芹百合", help="Text to replace with")
     args = parser.parse_args()
 ```
-![[Pasted image 20241228084910.png]]
+![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L1/G500/05.png)
 
 3. 执行脚本
 ```bash
@@ -132,7 +133,7 @@ cd ~/finetune/data
 python change_script.py ./assistant_Tuner.jsonl ./assistant_Tuner_change.jsonl
 ```
 
-![[Pasted image 20241228085052.png]]
+![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L1/G500/06.png)
 输出目录结构和教材一致
 
 4. 查看数据
@@ -140,7 +141,7 @@ python change_script.py ./assistant_Tuner.jsonl ./assistant_Tuner_change.jsonl
 cat assistant_Tuner_change.jsonl | head -n 3
 ```
 检查，确认了自己要修改的名字在数据中
-![[Pasted image 20241228085213.png]]
+![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L1/G500/07.png)
 
 # 训练启动
 
@@ -197,10 +198,10 @@ alpaca_en = dict(
     use_varlen_attn=use_varlen_attn)
 ```
 
-![[Pasted image 20241228085839.png]]
+![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L1/G500/08.png)
 
 
-![[Pasted image 20241228090032.png]]
+![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L1/G500/09.png)
 
 除此之外，我们还可以对一些重要的参数进行调整，包括学习率（lr）、训练的轮数（max_epochs）等等。
 
@@ -251,7 +252,7 @@ conda activate xtuner-env
 xtuner train ./config/internlm2_5_chat_7b_qlora_alpaca_e3_copy.py --deepspeed deepspeed_zero2 --work-dir ./work_dirs/assistTuner
 ```
 
-![[Pasted image 20241229012727.png]]
+![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L1/G500/10.png)
 
 ## 权重转换
 
@@ -280,7 +281,7 @@ export MKL_THREADING_LAYER=GNU
 xtuner convert pth_to_hf ./internlm2_5_chat_7b_qlora_alpaca_e3_copy.py ${pth_file} ./hf
 ```
 
-![[Pasted image 20241229013219.png]]
+![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L1/G500/11.png)
 
 模型格式转换完成后，我们的目录结构应该是这样子的。
 
@@ -293,7 +294,7 @@ xtuner convert pth_to_hf ./internlm2_5_chat_7b_qlora_alpaca_e3_copy.py ${pth_fil
 │   └── xtuner_config.py
 ```
 
-![[Pasted image 20241229013336.png]]
+![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L1/G500/12.png)
 
 转换完成后，可以看到模型被转换为 HuggingFace 中常用的 .bin 格式文件，这就代表着文件成功被转化为 HuggingFace 格式了。
 
@@ -355,7 +356,7 @@ xtuner convert merge /root/finetune/models/internlm2_5-7b-chat ./hf ./merged --m
 │   └── tokenizer_config.json
 ```
 
-![[Pasted image 20241229013951.png]]
+![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L1/G500/13.png)
 在模型合并完成后，我们就可以看到最终的模型和原模型文件夹非常相似，包括了分词器、权重文件、配置信息等等。
 
 ## 模型 WebUI 对话
@@ -383,4 +384,4 @@ streamlit run /root/Tutorial/tools/L1_XTuner_code/xtuner_streamlit_demo.py
 
 运行后，确保端口映射正常，如果映射已断开则需要重新做一次端口映射。
 
-![[Pasted image 20241229022902.png]]
+![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L1/G500/13.png)
