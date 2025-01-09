@@ -18,8 +18,7 @@ MindSearch 是一个开源的 AI 搜索引擎框架，具有与 Perplexity.ai Pr
 ### 1.2.1 配置 codespace
 
 在 https://github.com/codespaces  中选择 Blank 模板并创建
-
-![[Pasted image 20250107192022.png]]
+![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L2/G600/01.png)
 
 ### 1.2.2 创建conda 环境并安装依赖
 
@@ -29,9 +28,9 @@ MindSearch 是一个开源的 AI 搜索引擎框架，具有与 Perplexity.ai Pr
 conda create -n mindsearch python=3.10 -y
 conda init
 ```
- ![[Pasted image 20250107192553.png]]
+![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L2/G600/02.png)
 
-![[Pasted image 20250107192705.png]]
+![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L2/G600/03.png)
 
 如果是新建的codespace，在第一次创建conda环境时，需要conda init，**再另启一个终端并activate**
 
@@ -44,9 +43,9 @@ git clone https://github.com/InternLM/MindSearch.git && cd MindSearch && git che
 pip install -r requirements.txt
 ```
 切换到 mindsearch 环境
-![[Pasted image 20250107192909.png]]
+![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L2/G600/04.png)
 安装完相关依赖
-![[Pasted image 20250107193140.png]]
+![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L2/G600/05.png)
 ## 1.3 获取硅基流动 API KEY
 
 注册硅基流动并获取 API KEY ，注意保密。
@@ -54,11 +53,11 @@ pip install -r requirements.txt
 ## 1.4 启动 mindsearch
 
 
-![[Pasted image 20250107193911.png]]
+![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L2/G600/06.png)
 
-![[Pasted image 20250107194139.png]]
+![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L2/G600/07.png)
 
-![[Pasted image 20250107194242.png]]
+![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L2/G600/08.png)
 
 ## 2.5 部署到自己的 HuggingFace Spaces 
 
@@ -76,7 +75,7 @@ pip install -r requirements.txt
 - Space Hardware选择第一条，即**Free的2vCPU**即可
 - 填写好SILICON_API_KEY，即上面提到的硅基流动的API KEY
 
-![[Pasted image 20250107194802.png]]
+![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L2/G600/09.png)
 
 部署完成
 https://huggingface.co/spaces/loshunter/MindSearch
@@ -90,7 +89,7 @@ What are the top 10 e-commerce websites?
 ```
 
 但是因为 duckduckgosearch 模块的问题，一直没跑通过。
-![[Pasted image 20250107204107.png]]
+![](https://github.com/SunXiaoXiang/InternLM_camp4/blob/main/imgs/L2/G600/10.png)
 
 继续，教程上提示：
 测试时可能会发现页面卡住了很久（两三分钟），我们可以查看日志，最后两行可能报如下错误：
